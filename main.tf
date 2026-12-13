@@ -12,10 +12,11 @@ module "vpc" {
 }
 
 module "ec2" {
-  source = "./modules/ec2"
+  source = "./modules/vpc/ec2"
 
   vpc_id      = module.vpc.vpc_id
   public_1_id = module.vpc.public_1_id
   public_2_id = module.vpc.public_2_id
   private_id  = module.vpc.private_id
+  admin_cidr  = var.admin_cidr
 }
