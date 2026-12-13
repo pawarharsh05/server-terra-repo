@@ -16,6 +16,7 @@ The default AWS region is `ap-south-1`. Review all CIDR ranges, AMI values, inst
 ```text
 .
 ├── main.tf
+├── versions.tf
 ├── variables.tf
 ├── outputs.tf
 ├── terraform.tfvars.example
