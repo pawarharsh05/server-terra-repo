@@ -17,3 +17,7 @@ variable "public_subnet_2_cidr" {
 variable "private_subnet_cidr" {
   default = "11.0.3.0/24"
 }
+variable "admin_cidr" {
+  description = "Trusted administrator CIDR allowed to reach the public RDP jump hosts (use your public IP /32)."
+  type        = string
+}
